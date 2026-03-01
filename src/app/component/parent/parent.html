@@ -1,0 +1,6 @@
+<p>parent works!</p>
+<p>{{myFullname()}}</p>
+<h2>{{myChildPatientName()}}</h2>
+<div class="card m-3">
+    <app-child [myParentFullName]="myFullname()" (myPatientName)="onGettingChildCompPatientName($event)"></app-child>
+</div>
